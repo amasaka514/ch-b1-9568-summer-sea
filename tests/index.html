@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>绘屿课堂 · 浏览器验收</title>
+<style>
+body{font:15px/1.65 system-ui;max-width:1080px;margin:2em auto;padding:0 12px;color:#15313b}
+table{width:100%;border-collapse:collapse;table-layout:fixed;overflow-wrap:anywhere}
+th,td{padding:8px;text-align:left;border:1px solid #dbe9e7}
+th:first-child{width:34%}th:last-child{width:12%}
+tr:nth-child(odd){background:#f1f9f7}
+.fail{color:#af3020}strong{color:#05766a}iframe{width:100%;height:530px;border:0}
+</style>
+<h1>绘屿课堂 · 浏览器验收</h1>
+<p>使用同源独立测试记录。刷新本页复跑，避免同时打开多个测试页。需要允许站点存储以测试刷新。</p>
+<strong id="result">运行中…</strong>
+<table><thead><tr><th>编号与操作</th><th>固定预期</th><th>实际</th><th>判定</th></tr></thead><tbody></tbody></table>
+<iframe title="试验页面"></iframe>
+<script type="module" src="check.js"></script>
+</html>

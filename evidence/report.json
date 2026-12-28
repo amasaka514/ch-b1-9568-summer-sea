@@ -1,0 +1,502 @@
+{
+  "python": "Python 3.11.18",
+  "checks": [
+    {
+      "case": "tests",
+      "expected": "pass",
+      "actual": "pass",
+      "passed": true
+    },
+    {
+      "case": "1440 initial layout",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case": "1440 reload",
+      "expected": [
+        "25%",
+        "true",
+        "true",
+        "true"
+      ],
+      "actual": [
+        "25%",
+        "true",
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "case": "1440 reload layout",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case": "1440 locked",
+      "expected": [
+        "12.5%",
+        "true",
+        true
+      ],
+      "actual": [
+        "12.5%",
+        "true",
+        true
+      ],
+      "passed": true
+    },
+    {
+      "case": "1440 filter",
+      "expected": [
+        "2"
+      ],
+      "actual": [
+        "2"
+      ],
+      "passed": true
+    },
+    {
+      "case": "1440 notice cleared",
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "case": "Escape",
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "case": "1440 last preview layout",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case": "390 initial layout",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case": "390 jump",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "case": "390 reload",
+      "expected": [
+        "25%",
+        "true",
+        "true",
+        "true"
+      ],
+      "actual": [
+        "25%",
+        "true",
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "case": "390 reload layout",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case": "390 locked",
+      "expected": [
+        "12.5%",
+        "true",
+        true
+      ],
+      "actual": [
+        "12.5%",
+        "true",
+        true
+      ],
+      "passed": true
+    },
+    {
+      "case": "390 filter",
+      "expected": [
+        "2"
+      ],
+      "actual": [
+        "2"
+      ],
+      "passed": true
+    },
+    {
+      "case": "390 notice cleared",
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "case": "390 last preview layout",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case": "320 initial layout",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case": "320 last preview layout",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case": "320 saved 12.5% layout",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case": "320 jump text",
+      "expected": "目录 · 12.5%",
+      "actual": "目录 · 12.5%",
+      "passed": true
+    },
+    {
+      "case": "375 initial layout",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case": "375 last preview layout",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case": "768 initial layout",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case": "768 last preview layout",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case": "901 initial layout",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case": "901 last preview layout",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case": "1024 initial layout",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case": "1024 last preview layout",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case": "denied",
+      "expected": [
+        true,
+        "12.5%",
+        "true"
+      ],
+      "actual": [
+        true,
+        "12.5%",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "case": "denied layout",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case": "denied reload",
+      "expected": "0%",
+      "actual": "0%",
+      "passed": true
+    },
+    {
+      "case": "quota",
+      "expected": [
+        true,
+        "12.5%",
+        "true"
+      ],
+      "actual": [
+        true,
+        "12.5%",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "case": "quota layout",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case": "quota reload",
+      "expected": "0%",
+      "actual": "0%",
+      "passed": true
+    },
+    {
+      "case": "console, page, HTTP, external errors",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    }
+  ],
+  "origin": "http://127.0.0.1:52808",
+  "browser": "Edge 159.0.4402.78",
+  "browserAssertions": [
+    [
+      "C1 课程概览",
+      "[\"夏日海风：日系场景插画课\",\"青屿 老师4 章 · 8 节课2 小时 20 分钟入门友好\"]",
+      "[\"夏日海风：日系场景插画课\",\"青屿 老师4 章 · 8 节课2 小时 20 分钟入门友好\"]",
+      "通过"
+    ],
+    [
+      "C1 全部课时",
+      "[1,2,3,4,5,6,7,8]",
+      "[1,2,3,4,5,6,7,8]",
+      "通过"
+    ],
+    [
+      "P1 初始状态",
+      "[\"海岸线与画面构图\",\"已完成 0 / 8 节\",\"0%\",0]",
+      "[\"海岸线与画面构图\",\"已完成 0 / 8 节\",\"0%\",0]",
+      "通过"
+    ],
+    [
+      "F1 空筛选",
+      "[[],\"还没有完成的课时\"]",
+      "[[],\"还没有完成的课时\"]",
+      "通过"
+    ],
+    [
+      "F1 可试看",
+      "[1,2,3,4]",
+      "[1,2,3,4]",
+      "通过"
+    ],
+    [
+      "C2 切换课时 1",
+      "[\"海岸线与画面构图\",\"../inputs/plate1.svg\",\"1\",true,true]",
+      "[\"海岸线与画面构图\",\"../inputs/plate1.svg\",\"1\",true,true]",
+      "通过"
+    ],
+    [
+      "C2 切换课时 2",
+      "[\"积云与海面的光感\",\"../inputs/plate2.svg\",\"2\",true,true]",
+      "[\"积云与海面的光感\",\"../inputs/plate2.svg\",\"2\",true,true]",
+      "通过"
+    ],
+    [
+      "C2 切换课时 3",
+      "[\"绘制海边的红电车\",\"../inputs/plate3.svg\",\"3\",true,true]",
+      "[\"绘制海边的红电车\",\"../inputs/plate3.svg\",\"3\",true,true]",
+      "通过"
+    ],
+    [
+      "C2 切换课时 4",
+      "[\"从晴昼到落日的配色\",\"../inputs/plate4.svg\",\"4\",true,true]",
+      "[\"从晴昼到落日的配色\",\"../inputs/plate4.svg\",\"4\",true,true]",
+      "通过"
+    ],
+    [
+      "C2 最后一节试看禁止向后",
+      "true",
+      "true",
+      "通过"
+    ],
+    [
+      "C2 回到第 3 节",
+      "绘制海边的红电车",
+      "绘制海边的红电车",
+      "通过"
+    ],
+    [
+      "C2 首节禁止向前",
+      "true",
+      "true",
+      "通过"
+    ],
+    [
+      "C3 色值",
+      "#163450",
+      "#163450",
+      "通过"
+    ],
+    [
+      "C3 放大",
+      "true",
+      "true",
+      "通过"
+    ],
+    [
+      "C3 关闭",
+      "false",
+      "false",
+      "通过"
+    ],
+    [
+      "P1 完成 1",
+      "[\"海岸线与画面构图\",\"已完成 1 / 8 节\",\"12.5%\",1]",
+      "[\"海岸线与画面构图\",\"已完成 1 / 8 节\",\"12.5%\",1]",
+      "通过"
+    ],
+    [
+      "P1 完成 2",
+      "[\"积云与海面的光感\",\"已完成 2 / 8 节\",\"25%\",2]",
+      "[\"积云与海面的光感\",\"已完成 2 / 8 节\",\"25%\",2]",
+      "通过"
+    ],
+    [
+      "P1 再次写入 2 完成",
+      "[\"积云与海面的光感\",\"已完成 2 / 8 节\",\"25%\",2]",
+      "[\"积云与海面的光感\",\"已完成 2 / 8 节\",\"25%\",2]",
+      "通过"
+    ],
+    [
+      "P1 存储唯一 ID",
+      "[1,2]",
+      "[1,2]",
+      "通过"
+    ],
+    [
+      "P2 重新载入，恢复 2 与进度",
+      "[\"积云与海面的光感\",\"已完成 2 / 8 节\",\"25%\",2]",
+      "[\"积云与海面的光感\",\"已完成 2 / 8 节\",\"25%\",2]",
+      "通过"
+    ],
+    [
+      "P2 收藏恢复",
+      "true",
+      "true",
+      "通过"
+    ],
+    [
+      "F1 折叠第 1 章",
+      "[[3,4,5,6,7,8],[\"积云与海面的光感\",\"已完成 2 / 8 节\",\"25%\",2]]",
+      "[[3,4,5,6,7,8],[\"积云与海面的光感\",\"已完成 2 / 8 节\",\"25%\",2]]",
+      "通过"
+    ],
+    [
+      "F1 全部收起",
+      "[[],[\"积云与海面的光感\",\"已完成 2 / 8 节\",\"25%\",2]]",
+      "[[],[\"积云与海面的光感\",\"已完成 2 / 8 节\",\"25%\",2]]",
+      "通过"
+    ],
+    [
+      "F1 全部展开",
+      "8",
+      "8",
+      "通过"
+    ],
+    [
+      "F1 已完成筛选",
+      "[[1,2],[\"积云与海面的光感\",\"已完成 2 / 8 节\",\"25%\",2]]",
+      "[[1,2],[\"积云与海面的光感\",\"已完成 2 / 8 节\",\"25%\",2]]",
+      "通过"
+    ],
+    [
+      "P2 取消 1，同步筛选",
+      "[[2],[\"海岸线与画面构图\",\"已完成 1 / 8 节\",\"12.5%\",1]]",
+      "[[2],[\"海岸线与画面构图\",\"已完成 1 / 8 节\",\"12.5%\",1]]",
+      "通过"
+    ],
+    [
+      "L1 受限课 5",
+      "[[\"海岸线与画面构图\",\"已完成 1 / 8 节\",\"12.5%\",1],false,false,[2]]",
+      "[[\"海岸线与画面构图\",\"已完成 1 / 8 节\",\"12.5%\",1],false,false,[2]]",
+      "通过"
+    ],
+    [
+      "L1 受限课 6",
+      "[[\"海岸线与画面构图\",\"已完成 1 / 8 节\",\"12.5%\",1],false,false,[2]]",
+      "[[\"海岸线与画面构图\",\"已完成 1 / 8 节\",\"12.5%\",1],false,false,[2]]",
+      "通过"
+    ],
+    [
+      "L1 受限课 7",
+      "[[\"海岸线与画面构图\",\"已完成 1 / 8 节\",\"12.5%\",1],false,false,[2]]",
+      "[[\"海岸线与画面构图\",\"已完成 1 / 8 节\",\"12.5%\",1],false,false,[2]]",
+      "通过"
+    ],
+    [
+      "L1 受限课 8",
+      "[[\"海岸线与画面构图\",\"已完成 1 / 8 节\",\"12.5%\",1],false,false,[2]]",
+      "[[\"海岸线与画面构图\",\"已完成 1 / 8 节\",\"12.5%\",1],false,false,[2]]",
+      "通过"
+    ],
+    [
+      "L1 切回试看清除受限提示",
+      "true",
+      "true",
+      "通过"
+    ],
+    [
+      "P3 试看上限",
+      "[\"50%\",4]",
+      "[\"50%\",4]",
+      "通过"
+    ],
+    [
+      "S1 排除重复、越权和类型错误",
+      "[\"海岸线与画面构图\",\"已完成 1 / 8 节\",\"12.5%\",1]",
+      "[\"海岸线与画面构图\",\"已完成 1 / 8 节\",\"12.5%\",1]",
+      "通过"
+    ],
+    [
+      "S1 非数组忽略，保留合法选课",
+      "[\"从晴昼到落日的配色\",\"0%\"]",
+      "[\"从晴昼到落日的配色\",\"0%\"]",
+      "通过"
+    ],
+    [
+      "S1 损坏记录恢复",
+      "[\"海岸线与画面构图\",\"已完成 0 / 8 节\",\"0%\",0]",
+      "[\"海岸线与画面构图\",\"已完成 0 / 8 节\",\"0%\",0]",
+      "通过"
+    ],
+    [
+      "S2 写入异常，内存仍可用",
+      "[false,\"积云与海面的光感\",\"12.5%\"]",
+      "[false,\"积云与海面的光感\",\"12.5%\"]",
+      "通过"
+    ]
+  ],
+  "passed": true
+}
